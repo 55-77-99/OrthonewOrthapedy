@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORTHONEV-ORTHOPEDİC</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+
+    <header>
+
+        <div id="logo">
+            <img src="img/logo.png" alt="">
+
+        </div>
+
+
+        <div id="nav">
+            <a href="index.html" data-tr="ANA SAYFA" data-en="HOME" data-ar="الصفحة الرئيسية">ANA SAYFA</a>
+            <a href="urn.html" data-tr="ÜRÜNLER" data-en="PRODUCTS" data-ar="منتجات">ÜRÜNLER</a>
+            <a href="iletisim.html" data-tr="İLETİŞİM" data-en="CONTACT" data-ar="اتصل">İLETİŞİM</a>
+        </div>
+
+        <div class="lang-controls">
+            <button onclick="changeLang('tr')" title="Türkçe">TR</button>
+            <button onclick="changeLang('en')" title="English">EN</button>
+            <button onclick="changeLang('ar')" title="Arapça">AR</button>
+        </div>
+    </header>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="slider-wrap2">
+
+  <!-- SOL BÜYÜK KART -->
+  <div class="big-card2 left-card2 logo-card2">
+
+  <div class="logo-box2">
+    <img src="img/logo.png" alt="Firma Logo">
+  </div>
+
+  <span class="firma-adi2">ORTHONEW ORTOPEDİ</span>
+
+</div>
+
+  <!-- SLIDER (AYNI) -->
+  <div class="product-slider2 glass2">
+
+    <button class="nav2 prev2">‹</button>
+    <button class="nav2 next2">›</button>
+
+    <div class="slide2 active2">
+      <div class="text-area2">
+        <h2 class="title2">SÜNGER BOYUNLUK</h2>
+        <h4 class="category2">BOYUNLUK</h4>
+        <p class="desc2">Servikal disk herni, kas zorlanmaları ve spazmı, duygusal feedback durumlarında 
+kullanılması tavsiye edilir.</p>
+      </div>
+      <div class="image-area2 img12"></div>
+    </div>
+
+    <div class="slide2">
+      <div class="text-area2">
+        <h2 class="title2">ÇOCUK VELPO BANDAJI</h2>
+        <h4 class="category2">ÇOCUK ORTOPEDİ</h4>
+        <p class="desc2">Humerus kırıkları, omuz çıkıkları, omuz ve kol dinlendirmelerinde, posttravmatik 
+durumlarda, omuz ve kolun üst kısmına mükemmel stabilizasyon sağlar.</p>
+      </div>
+      <div class="image-area2 img22"></div>
+    </div>
+
+  </div>
+
+  <!-- SAĞ BÜYÜK KART -->
+  <div class="big-card2 right-card2">
+    <h3>150+</h3>
+    <p>SİZİN VE SAĞLINIZ İÇİN<br>GENİŞ ÜRÜN YELPAZESİ</p>
+  </div>
+
+</div>
+
+<script>
+const slides2 = document.querySelectorAll('.slide2');
+let index2 = 0;
+
+function showSlide2(i){
+  slides2.forEach(slide=>{
+    slide.classList.remove('active2');
+    slide.querySelectorAll('*').forEach(el=>{
+      el.style.animation='none';
+      el.offsetHeight;
+      el.style.animation='';
+    });
+  });
+  slides2[i].classList.add('active2');
+}
+
+document.querySelector('.next2').onclick=()=>{
+  index2=(index2+1)%slides2.length;
+  showSlide2(index2);
+};
+
+document.querySelector('.prev2').onclick=()=>{
+  index2=(index2-1+slides2.length)%slides2.length;
+  showSlide2(index2);
+};
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="ort">
+
+
+
+
+
+<div class="card2 catalog-premium-card">
+  <div class="card-glow"></div>
+  <div class="card-content-wrap">
+    <div class="icon-box">
+      <i class="fa-solid fa-file-pdf"></i>
+    </div>
+    <h2 class="card-title2">ÜRÜN KATOLOĞUMUZ</h2>
+    <p class="card-text2">LÜTFEN KATOLOĞU İNDİRMEK İÇİN DÜĞMEYE BASINIZ.</p>
+    <a href="downloads/PDF.pdf" download="Orthonew_Katalog.pdf" class="card-btn2 download-glow-btn">
+      <span>İNDİR</span>
+      <i class="fa-solid fa-cloud-arrow-down"></i>
+    </a>
+  </div>
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<div id="b2">
+    <img src="img/banner2.png" alt="">
+
+</div>
+
+
+
+
+
+
+<div class="slider">
+  <div class="slides">
+    <div class="slide" style="background-image:url('img/1.png')"></div>
+    <div class="slide" style="background-image:url('img/2.png')"></div>
+    <div class="slide" style="background-image:url('img/3.png')"></div>
+    <div class="slide" style="background-image:url('img/4.png')"></div>
+    <div class="slide" style="background-image:url('img/5.png')"></div>
+    <div class="slide" style="background-image:url('img/6.png')"></div>
+    <div class="slide" style="background-image:url('img/7.png')"></div>
+    <div class="slide" style="background-image:url('img/8.png')"></div>
+    <div class="slide" style="background-image:url('img/9.png')"></div>
+    <div class="slide" style="background-image:url('img/10.png')"></div>
+  </div>
+</div>
+
+<script>
+
+  const slidesContainer = document.querySelector('.slides');
+const slides = Array.from(document.querySelectorAll('.slide'));
+const slideWidth = 250 + 10; // slide genişliği + gap
+const totalSlides = slides.length;
+
+// slides’ları kopyala sonsuz scroll için
+slides.forEach(slide => {
+  const clone = slide.cloneNode(true);
+  slidesContainer.appendChild(clone);
+});
+
+let position = 0;
+const speed = 1; // px/frame kaydırma hızı
+
+function moveSlides() {
+  position -= speed;
+
+  // toplam genişlik = orijinal slide sayısı * slideWidth
+  const totalWidth = totalSlides * slideWidth;
+
+  if (Math.abs(position) >= totalWidth) {
+    position = 0; // smooth yeniden başa
+  }
+
+  slidesContainer.style.transform = `translateX(${position}px)`;
+  requestAnimationFrame(moveSlides);
+}
+
+moveSlides();
+</script>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-item">
+      <i class="fa-solid fa-location-dot"></i>
+      <p>
+        Yeşilkent Mahallesi<br>
+        Birlik Cad. No:35/A<br>
+        Avcılar / İstanbul
+      </p>
+    </div>
+
+    <div class="footer-item">
+      <i class="fa-solid fa-phone"></i>
+      <p>0 (212) 272 34 57</p>
+    </div>
+
+    <div class="footer-item">
+      <i class="fa-brands fa-whatsapp"></i>
+      <p>0 (538) 272 17 13</p>
+    </div>
+
+    <div class="footer-item">
+      <i class="fa-solid fa-envelope"></i>
+      <p>orthonewortopedi@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Orthonew Ortopedi • 
+  </div>
+</footer>
+    
+    <script>
+        const dictionary = {
+            "ANA SAYFA": { "en": "HOME", "ar": "الرئيسية" },
+            "ÜRÜNLER": { "en": "PRODUCTS", "ar": "المنتجات" },
+            "İLETİŞİM": { "en": "CONTACT", "ar": "اتصل بنا" },
+            "ORTHONEW ORTOPEDİ": { "en": "ORTHONEW ORTHOPEDIC", "ar": "أورثونيو للأطراف الصناعية" },
+            "SÜNGER BOYUNLUK": { "en": "FOAM COLLAR", "ar": "طوق عنق إسفنجي" },
+            "BOYUNLUK": { "en": "NECK BRACE", "ar": "دعامة الرقبة" },
+            "Servikal disk herni, kas zorlanmaları ve spazmı, duygusal feedback durumlarında kullanılması tavsiye edilir.": { 
+                "en": "Recommended for cervical disc herniation, muscle strains and spasms, and emotional feedback situations.", 
+                "ar": "يوصى به للانزلاق الغضروفي العنقي، وإجهاد العضلات وتشنجاتها، وحالات التغذية الراجعة العاطفية." 
+            },
+            "ÇOCUK VELPO BANDAJI": { "en": "PEDIATRIC VELPEAU BANDAGE", "ar": "ضمادة فيلبو للأطفال" },
+            "ÇOCUK ORTOPEDİ": { "en": "PEDIATRIC ORTHOPEDICS", "ar": "أورثوبيديا الأطفال" },
+            "Humerus kırıkları, omuz çıkıkları, omuz ve kol dinlendirmelerinde, posttravmatik durumlarda, omuz ve kolun üst kısmına mükemmel stabilizasyon sağlar.": { 
+                "en": "Provides excellent stabilization for humerus fractures, shoulder dislocations, shoulder and arm resting, and post-traumatic situations.", 
+                "ar": "يوفر تثبيتًا ممتازًا لكسور العضد، وخلع الكتف، وراحة الكتف والذراع، وحالات ما بعد الصدمة." 
+            },
+            "SİZİN VE SAĞLINIZ İÇİN": { "en": "FOR YOU AND YOUR HEALTH", "ar": "من أجلك ومن أجل صحتك" },
+            "GENİŞ ÜRÜN YELPAZESİ": { "en": "WIDE PRODUCT RANGE", "ar": "مجموعة واسعة من المنتجات" },
+            "Başlık Buraya": { "en": "Title Here", "ar": "العنوان هنا" },
+            "Bu kısımda kısa açıklama yazısı olacak, kartın içeriğini özetler.": { "en": "This section will have a short description text, summarizing the card content.", "ar": "سيكون لهذا القسم نص وصف قصير، يلخص محتوى البطاقة." },
+            "Tıkla": { "en": "Click", "ar": "انقر" },
+            "Yeşilkent Mahallesi": { "en": "Yesilkent District", "ar": "حي يشيل كينت" },
+            "Birlik Cad. No:35/A": { "en": "Birlik St. No:35/A", "ar": "شارع بيرليك رقم: 35/أ" },
+            "Avcılar / İstanbul": { "en": "Avcilar / Istanbul", "ar": "افجيلار / اسطنبول" }
+        };
+
+        let textNodes = [];
+        function initTextNodes(node) {
+            if (node.nodeType === Node.TEXT_NODE) {
+                let norm = node.nodeValue.replace(/\s+/g, ' ').trim();
+                if (norm.length > 0) {
+                    textNodes.push({ node: node, originalText: node.nodeValue, normKey: norm });
+                }
+            } else if (node.nodeType === Node.ELEMENT_NODE && node.nodeName !== 'SCRIPT' && node.nodeName !== 'STYLE') {
+                for (let child of node.childNodes) initTextNodes(child);
+            }
+        }
+
+        function changeLang(lang) {
+            document.body.style.direction = (lang === 'ar') ? 'rtl' : 'ltr';
+            if (textNodes.length === 0) initTextNodes(document.body);
+            textNodes.forEach(item => {
+                let replacement = item.originalText;
+                if (lang !== 'tr') {
+                    let dictEntry = null;
+                    for (let key in dictionary) {
+                        if (key.toLowerCase() === item.normKey.toLowerCase()) {
+                            dictEntry = dictionary[key];
+                            break;
+                        }
+                    }
+                    if (dictEntry && dictEntry[lang]) {
+                        replacement = item.originalText.replace(item.originalText.trim(), dictEntry[lang]);
+                    }
+                }
+                item.node.nodeValue = replacement;
+            });
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+</html>
